@@ -1,0 +1,33 @@
+# AI Recommendation System
+
+# Items and their categories
+items = {
+    "Python Programming": "technology",
+    "Artificial Intelligence": "technology",
+    "Data Science": "technology",
+    "Football": "sports",
+    "Cricket": "sports",
+    "Basketball": "sports",
+    "Music Production": "music",
+    "Guitar Basics": "music",
+    "Piano Lessons": "music"
+}
+
+# Get user preference
+user_interest = input("Enter your interest (technology/sports/music): ").lower()
+
+# Find recommendations
+recommendations = []
+
+for item, category in items.items():
+    if category == user_interest:
+        recommendations.append(item)
+
+# Display results
+print("\nRecommended Items:")
+
+if recommendations:
+    for item in recommendations:
+        print("-", item)
+else:
+    print("No recommendations found for your interest.")
